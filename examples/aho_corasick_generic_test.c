@@ -1,3 +1,4 @@
+#define _POSIX_C_SOURCE 200809L
 #undef NDEBUG
 #include "aho_corasick.h"
 #include <assert.h>
